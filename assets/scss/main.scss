@@ -1,0 +1,38 @@
+// Force Full Height
+html,
+body,
+body > div:first-child,
+div#__next,
+div#__next > div {
+    height: 100%;
+}
+
+.wrapper {
+    &-superlotto {
+        background-image: url(~/assets/img/superlotto_bg.png);
+    }
+    &-fastdraw {
+        background-image: url(~/assets/img/fastdraw_bg.png);
+    }
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.gamecard {
+    &-superlotto {
+        background-image: url(~/assets/img/starburst_bg.png);
+    }
+    &-fastdraw {
+        background-image: url(~/assets/img/starburst_bg2.png);
+    }
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.router-link-active.router-link-exact-active {
+    div:first-child {
+        @apply scale-x-100
+    }
+}
